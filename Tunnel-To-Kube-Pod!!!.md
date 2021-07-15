@@ -15,5 +15,5 @@ service ssh start  # or systemctl start ssh
 Tunnel!!!
 
 ```sh
-ssh user@kubeip -L 0.0.0.0:publicport:localhost:22
+kubectl port-forward pod/podname publicport:22 otherport:otherport ... --address 0.0.0.0
 ```
