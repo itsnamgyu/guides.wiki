@@ -1,0 +1,5 @@
+```
+find `jupyter --runtime-dir`
+sudo lsof /dev/nvidia0
+fuser -v /dev/nvidia*
+```
