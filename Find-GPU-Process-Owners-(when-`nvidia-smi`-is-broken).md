@@ -6,3 +6,6 @@ fuser -v /dev/nvidia*
 
 ### `fuser`: command not found
 
+```
+sudo apt install psmisc
+```
