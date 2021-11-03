@@ -25,6 +25,26 @@ sudo powertop
 nvidia-smi
 ```
 
+- Check disk space usage
+
+```
+df -h <dir>
+```
+
+- Check disk usage
+
+```
+sudo iotop  # sudo apt install iotop
+```
+
+### Info
+
+- Check disk info
+
+```
+sudo lshw -class disk  
+```
+
 ### Throttling
 
 - Throttle CPU clock speed
