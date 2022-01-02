@@ -1,0 +1,2 @@
+- Change `/etc/hostname` and restart
+- Reset PS1 variable (in bashrc)
