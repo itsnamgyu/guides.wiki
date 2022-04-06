@@ -27,7 +27,7 @@ for SPLIT in ${SPLITS[@]}; do
 done
 ```
 
-### For Loop Examples 2
+### For Loop Example 2
 
 ```bash
 export CUDA_VISIBLE_DEVICES=$((INDEX % 4))
