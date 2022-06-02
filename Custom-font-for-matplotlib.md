@@ -17,3 +17,9 @@ On Linux
 ~/.cache/matplotlib
 ~/.cache/matplotlib/fontlist-v330.json
 ```
+
+# 3. Set default font
+
+```python
+plt.rcParams.update({'font.family':'Times New Roman'})
+```
